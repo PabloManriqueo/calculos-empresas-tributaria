@@ -1,0 +1,20 @@
+TITULO;RECAUDO_ICA_SECTOR_CIIU
+ENTIDAD;SECRETARIA DISTRITAL DE HACIENDA
+AREA;Oficina de Inteligencia Tributaria
+FUENTE;Soportes Tributarios ICA
+FECHA DE CORTE;Agosto 15 de 2018
+FRECUENCIA DE PUBLICACIÓN;Anual
+CIFRAS;En pesos colombianos
+BREVE DESCRIPCIÓN DE LA BASE DE DATOS (INFORMACIÓN).;Información de Recaudo del impuesto Industria, Comercio, Avisos y Tableros, del año gravable 2007 al 2017 por Sector Economico y Actividad Econonimca CIIU SHD
+URL: donde se encuentra publicada la información en la página WEB de la entidad.;http://www.shd.gov.co/shd/menu-bit
+DEFINICIÓN DE CAMPOS - ID;Consecutivo
+DEFINICIÓN DE CAMPOS - SECTOR_ECONOMICO;Los sectores economicos son Industrial, Comercial, Servicio y Financiera
+DEFINICIÓN DE CAMPOS - AÑO GRAVABLE;Año gravable del Declarante
+DEFINICIÓN DE CAMPOS - PERIODO;Declaración bimestral (1 al 6), anual (7), los registros que son iguales a nulos, 0, y 9, porque no marcaron el bimestre o lo marcaron más de una vez
+DEFINICIÓN DE CAMPOS - TIPO_CONTRIBUYENTE;Es la clasificación que realiza la DIB, para los Grandes Contribuyentes, para todos los años gravables se tomo como fuente la última clasificación.
+DEFINICIÓN DE CAMPOS - CLASE_REGIMEN;Son las categorias Común (tienen la obligación de declaran bimestral o anual (anual a partir del año gravable 2017) y simplificado que declaran anual
+DEFINICIÓN DE CAMPOS - CODIGO CIIU SHD;Código de Actividad CIIU  Resolución 0079  de 2013 Secretaria de Hacienda
+DEFINICIÓN DE CAMPOS - DESCRIPCION_CIIU;Descripción Actividad Economica CIIU Revisión 4
+DEFINICIÓN DE CAMPOS - RECAUDO BIMESTRAL Y/O ANUAL;Valor pagado
+DEFINICIÓN DE CAMPOS - DECLARANTES BIMESTRALES CIIU;Es el número de contribuyentes únicospor detalle
+DEFINICIÓN DE CAMPOS - DECLARANTES POR AÑO GRAVABLE;Es el número de contribuyentes únicos por año gravable

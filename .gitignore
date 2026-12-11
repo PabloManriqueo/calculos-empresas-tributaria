@@ -1,0 +1,43 @@
+# generados al correr (se rehacen con python correr_todo.py)
+__pycache__/
+logs/
+resultados/calculos_renta_empresas*.xlsx
+
+# lo que no es cálculo: la nota, las gráficas de Flourish, la página, la calculadora y el método publicado
+nota/
+flourish/
+artefacto/
+calculadora/
+metodo/
+scripts/16_pagina_simple.py
+scripts/19_flourish_csv.py
+scripts/20_calculadora_datos.py
+scripts/plantilla_*.html
+datos/ejemplos_pagina.json
+
+# carpetas originales de los zip de la DIAN con rutas demasiado largas para Windows; sus Excel están copiados en
+# datos_dian/unz/cuantiles_<año>/
+datos_dian/unz/Clasificacion-*/
+
+# copias comprimidas de lo que ya está descomprimido en datos_dian/unz, y documentos de consulta
+datos_dian/raw/*.zip
+datos_dian/raw/*.pdf
+insumos/gmf/raw/*.pdf
+insumos/ica/raw/web/
+
+# Supersociedades: solo los archivos crudos que usan los cálculos de 2024
+insumos/supersoc/raw/*
+!insumos/supersoc/raw/eri_2024.csv
+!insumos/supersoc/raw/ciiu_2024.csv
+!insumos/supersoc/raw/esf_imp_2024.csv
+!insumos/supersoc/raw/esf_ppe_2024.csv
+!insumos/supersoc/raw/flujo_2023.csv
+!insumos/supersoc/raw/flujo_2024.csv
+!insumos/supersoc/raw/flujo_2025.csv
+!insumos/supersoc/raw/nombres_10000.csv
+insumos/supersoc/supersoc_empresas_2025.csv
+insumos/supersoc/supersoc_sector_2025.csv
+
+.env*
+.vercel
+resultados/*_prueba*

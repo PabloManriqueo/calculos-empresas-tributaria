@@ -1,0 +1,222 @@
+{
+ "meta": {
+  "anio": 2025,
+  "umbral_millones": 1892,
+  "uvt": 49799,
+  "sigma_act": 2.59,
+  "gmf_total_2025": 16552.4,
+  "ica_total_2024": 18100.0,
+  "nota": "miles de millones de pesos corrientes de 2025"
+ },
+ "sectores": [
+  {
+   "n": "Comercio",
+   "decl": 128835,
+   "ing": 946018.6,
+   "rlg": 41435.6,
+   "imp": 13744.9,
+   "sob": 1625.0,
+   "shSobre": 0.784,
+   "emp": 2746,
+   "bIng": 923037.9
+  },
+  {
+   "n": "Manufactura",
+   "decl": 82259,
+   "ing": 643725.7,
+   "rlg": 38481.5,
+   "imp": 11738.2,
+   "sob": 1615.2,
+   "shSobre": 0.839,
+   "emp": 2176,
+   "bIng": 620269.2
+  },
+  {
+   "n": "Financiero y seguros",
+   "decl": 19409,
+   "ing": 1280638.9,
+   "rlg": 21800.8,
+   "imp": 7686.5,
+   "sob": 289.8,
+   "shSobre": 0.92,
+   "emp": 738,
+   "bIng": 375820.2
+  },
+  {
+   "n": "Transporte",
+   "decl": 24625,
+   "ing": 175439.5,
+   "rlg": 21188.1,
+   "imp": 6875.8,
+   "sob": 967.9,
+   "shSobre": 0.914,
+   "emp": 613,
+   "bIng": 138206.6
+  },
+  {
+   "n": "Electricidad y gas",
+   "decl": 2817,
+   "ing": 132060.1,
+   "rlg": 17211.1,
+   "imp": 5338.4,
+   "sob": 837.0,
+   "shSobre": 0.973,
+   "emp": 383,
+   "bIng": 119099.0
+  },
+  {
+   "n": "Minas y petróleo",
+   "decl": 6543,
+   "ing": 195543.0,
+   "rlg": 15549.6,
+   "imp": 4380.0,
+   "sob": 295.2,
+   "shSobre": 0.956,
+   "emp": 272,
+   "bIng": 177939.6
+  },
+  {
+   "n": "Construcción",
+   "decl": 76628,
+   "ing": 176792.9,
+   "rlg": 12369.4,
+   "imp": 4127.7,
+   "sob": 419.2,
+   "shSobre": 0.678,
+   "emp": 928,
+   "bIng": 167786.2
+  },
+  {
+   "n": "Salud",
+   "decl": 17408,
+   "ing": 141216.4,
+   "rlg": 8699.4,
+   "imp": 2780.9,
+   "sob": 365.6,
+   "shSobre": 0.84,
+   "emp": 524,
+   "bIng": 133721.5
+  },
+  {
+   "n": "Servicios profesionales",
+   "decl": 59801,
+   "ing": 113556.4,
+   "rlg": 7770.0,
+   "imp": 2595.9,
+   "sob": 250.1,
+   "shSobre": 0.644,
+   "emp": 590,
+   "bIng": 101633.7
+  },
+  {
+   "n": "Información y comunicaciones",
+   "decl": 28834,
+   "ing": 123450.9,
+   "rlg": 7347.3,
+   "imp": 2095.6,
+   "sob": 277.2,
+   "shSobre": 0.754,
+   "emp": 512,
+   "bIng": 119138.2
+  },
+  {
+   "n": "Agro",
+   "decl": 40123,
+   "ing": 116779.4,
+   "rlg": 6014.5,
+   "imp": 1845.2,
+   "sob": 213.9,
+   "shSobre": 0.711,
+   "emp": 419,
+   "bIng": 112582.1
+  },
+  {
+   "n": "Servicios administrativos",
+   "decl": 19827,
+   "ing": 89664.8,
+   "rlg": 5247.5,
+   "imp": 1681.7,
+   "sob": 199.6,
+   "shSobre": 0.761,
+   "emp": 365,
+   "bIng": 86902.1
+  },
+  {
+   "n": "Inmobiliario",
+   "decl": 46673,
+   "ing": 39220.6,
+   "rlg": 4522.3,
+   "imp": 1565.9,
+   "sob": 133.8,
+   "shSobre": 0.592,
+   "emp": 345,
+   "bIng": 31389.8
+  },
+  {
+   "n": "Agua y saneamiento",
+   "decl": 10871,
+   "ing": 27718.6,
+   "rlg": 3337.4,
+   "imp": 1098.9,
+   "sob": 129.0,
+   "shSobre": 0.773,
+   "emp": 233,
+   "bIng": 26451.4
+  },
+  {
+   "n": "Hoteles y restaurantes",
+   "decl": 18061,
+   "ing": 42679.3,
+   "rlg": 2505.2,
+   "imp": 766.5,
+   "sob": 83.4,
+   "shSobre": 0.666,
+   "emp": 188,
+   "bIng": 41132.2
+  },
+  {
+   "n": "Arte y entretenimiento",
+   "decl": 9121,
+   "ing": 17715.3,
+   "rlg": 1410.8,
+   "imp": 451.8,
+   "sob": 55.8,
+   "shSobre": 0.791,
+   "emp": 86,
+   "bIng": 16444.8
+  },
+  {
+   "n": "Educación",
+   "decl": 14274,
+   "ing": 57017.0,
+   "rlg": 806.8,
+   "imp": 265.8,
+   "sob": 23.7,
+   "shSobre": 0.588,
+   "emp": 58,
+   "bIng": 52457.9
+  },
+  {
+   "n": "Administración pública",
+   "decl": 1638,
+   "ing": 136741.2,
+   "rlg": 461.7,
+   "imp": 153.1,
+   "sob": 20.7,
+   "shSobre": 0.898,
+   "emp": 19,
+   "bIng": 125302.4
+  },
+  {
+   "n": "Otros servicios",
+   "decl": 64345,
+   "ing": 40514.4,
+   "rlg": 503.9,
+   "imp": 146.5,
+   "sob": 11.0,
+   "shSobre": 0.435,
+   "emp": 28,
+   "bIng": 36082.7
+  }
+ ]
+}

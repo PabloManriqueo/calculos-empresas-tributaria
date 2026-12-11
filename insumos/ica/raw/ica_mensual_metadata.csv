@@ -1,0 +1,15 @@
+"TITULO	ESTADÍSTICAS RECAUDO MENSUALIZADO IMPUESTO ICA";
+"ENTIDAD	SECRETARIA DISTRITAL DE HACIENDA";
+"AREA	Oficina de Inteligencia Tributaria";
+"FUENTE	Soportes Tributarios";
+"FECHA DE CORTE	Septiembre 4 de 2019";
+"FRECUENCIA DE PUBLICACIÓN	Anual";
+"CIFRAS	En pesos colombianos";
+"BREVE DESCRIPCIÓN DE LA BASE DE DATOS (INFORMACIÓN)	""Estadísticas impuesto ICA, recaudo mensual,  por año y mes de presentación con la  vigencia que esta pagando";"  desde el año 1994 hasta 2018"""
+"URL:	http://www.shd.gov.co/shd/menu-bit";
+"DEFINICIÓN DE CAMPOS - ID	Consecutivo";
+"DEFINICIÓN DE CAMPOS - IMPUESTO	Impuesto declarado";
+"DEFINICIÓN DE CAMPOS - AÑO DE PRESENTACIÓN	Año de presentación es cuando el declarante presento el pago del impuesto.";
+"DEFINICIÓN DE CAMPOS - MES DE PRESENTACIÓN	Mes de presentación es cuando el declarante presento el pago del impuesto.";
+"DEFINICIÓN DE CAMPOS - CÓDIGO VIGENCIA	Es el año que esta declarando";
+"DEFINICIÓN DE CAMPOS - VALOR TOTAL PAGADO	Valor pagado del impuesto";
